@@ -1,9 +1,9 @@
 {
   "current": {
-    "vix": 21.96,
+    "vix": 21.22,
     "voo": 672.84,
-    "fear_greed": 29.1,
-    "updated_utc": "2026-12-01T03:59:45Z"
+    "fear_greed": 28.8,
+    "updated_utc": "2026-12-01T09:29:59Z"
   },
   "history": [
     {
@@ -18794,13 +18794,13 @@
       "date": "2026-11-30",
       "vix": 21.96,
       "voo": 672.84,
-      "fear_greed": 29.1
+      "fear_greed": 28.8
     },
     {
       "date": "2026-12-01",
-      "vix": 21.96,
+      "vix": 21.22,
       "voo": 672.84,
-      "fear_greed": 29.1
+      "fear_greed": 28.8
     }
   ]
 }
